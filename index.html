@@ -1,33 +1,32 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Table Calculator</title>
+  <meta charset="UTF-8">
+  <title>Table Calculator</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<h1>Table Calculator</h1>
+  <div class="app">
+    <div class="left">
+      <h1>Table Calculator</h1>
+      <p>Generate multiplication tables easily</p>
 
+      <form onsubmit="Calculate_Table(event)">
+        <input type="number" id="table" placeholder="Table (e.g 7)" required>
+        <input type="number" id="start" placeholder="Start (e.g 1)" required>
+        <input type="number" id="end" placeholder="End (e.g 10)" required>
 
+        <button type="submit">Generate</button>
+      </form>
+    </div>
 
-    <form onsubmit="Calculate_Table(event)">
-        <input type="number" placeholder="Enter the table You want to know" id="table">
-        <input type="number" placeholder="Enter the starting point" id="start">
-        <input type="number" placeholder="Enter the ending point" id="end">
-        <button type="submit">Submit</button>
-    </form>
+    <div class="right">
+      <div id="output" class="output"></div>
+    </div>
+  </div>
 
-
-
-
-
-
-
-
-
-
-
-    <script src="main.mjs"></script>
+  <script src="main.mjs"></script>
 </body>
 </html>
